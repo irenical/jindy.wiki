@@ -12,12 +12,12 @@ With the returned Config object you can do the following
 Fetch a value
 ```java
 config.getString("my.property");
-´´´
+```
 
 Fetch a value or a default if none is defined
 ```java
 config.getString("my.property","my default string");
-´´´
+```
 
 Force error handling if a value is not defined
 ```java
