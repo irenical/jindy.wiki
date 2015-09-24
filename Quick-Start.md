@@ -2,7 +2,7 @@
 
 ## Creating an Apache Commons Configuration based binding
 
-You need to create a class and a file in your application/library to get everything up and running.
+You need to create a class and a file in your application or library to get everything up and running.
 
 1. Include both jindy-api and jindi-commons-base in your project
 2. Create a factory class, extending CommonsConfigurationBaseFactory, like so:
@@ -25,4 +25,4 @@ public class CommonsConfigurationExample extends CommonsConfigurationBaseFactory
 org.irenical.jindy.common.CommonsConfigurationExample
 ```
 
-4. That's it
+4. That's it. If this is a library, you can simply build it and include it in every other project you want.
