@@ -50,6 +50,6 @@ Multiple bindings are not allowed, you should get a runtime error if more than o
 jindy-api only provides the API, not any implementation of actual configuration retrieval. For the Config API to work in runtime, you must add a valid binding to your final application.
 You can build one from scratch, or extend one of the following:
 
-*[Using Apache Commons Configuration](https://github.com/irenical/jindy/wiki/Apache-Commons-Configuration-Binding)
+[Using Apache Commons Configuration](https://github.com/irenical/jindy/wiki/Apache-Commons-Configuration-Binding)
 
-*[Using Netflix's Archaius](https://github.com/irenical/jindy/wiki/Netflix's-Archaius-Binding)
+[Using Netflix's Archaius](https://github.com/irenical/jindy/wiki/Netflix's-Archaius-Binding)
