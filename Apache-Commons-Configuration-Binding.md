@@ -23,4 +23,4 @@ public class CommonsConfigurationExample extends CommonsConfigurationBaseFactory
 org.irenical.jindy.common.CommonsConfigurationExample
 ```
 
-* That's it. If this is a library, you can simply build it and include it in every other project you want.
+* That's it. If this is a library, you can simply build it and include it in every other project you want. Either way the setup should run on your first call to ConfigFactory.getConfig()
